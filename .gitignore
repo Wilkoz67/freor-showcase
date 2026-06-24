@@ -1,0 +1,8 @@
+# temp preview / screenshot files
+_*.html
+_*.png
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store

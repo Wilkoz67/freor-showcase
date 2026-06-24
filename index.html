@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FREOR — Išmaniojo šaldymo ateitis</title>
+  <meta name="description" content="Ekologiški šaldymo sprendimai. Koncepcinė svetainė, sukurta Mareko Jancevičiaus, įkvėpta FREOR inovacijų ir tvarumo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="FREOR">
+        <img class="nav__logo-img" src="images/freor-logo-white.png" alt="FREOR" />
+      </a>
+      <nav class="nav__links">
+        <a href="#products" data-i18n="nav.products">Produktai</a>
+        <a href="#tech" data-i18n="nav.tech">Technologijos</a>
+        <a href="#marketing" data-i18n="nav.mkt">Reklama</a>
+        <a href="#about" data-i18n="nav.about">Apie projektą</a>
+      </nav>
+      <div class="nav__right">
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn is-active" data-lang="lt">LT</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+        </div>
+        <a href="#about" class="btn btn--ghost nav__cta" data-i18n="nav.cta">Susipažinti</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__glow"></div>
+    <div class="container hero__inner">
+      <p class="hero__eyebrow reveal" data-i18n="hero.eyebrow">Ekologiškas šaldymas · koncepcija</p>
+      <h1 class="hero__title reveal">
+        <span data-i18n="hero.title1">Išmaniojo šaldymo</span><br />
+        <span class="grad" data-i18n="hero.title2">ateitis</span>
+      </h1>
+      <p class="hero__sub reveal" data-i18n="hero.sub">
+        Ekologiški šaldymo sprendimai, sukurti tvariam ir energiją tausojančiam pasauliui.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#products" class="btn btn--primary" data-i18n="hero.cta1">Naršyti produktus</a>
+        <a href="#tech" class="btn btn--ghost" data-i18n="hero.cta2">Technologijos</a>
+      </div>
+
+      <div class="hero__stats reveal">
+        <div class="stat"><strong data-count="60" data-suffix="%">0</strong><span data-i18n="hero.stat1">mažesnės energijos sąnaudos</span></div>
+        <div class="stat"><strong data-count="100" data-suffix="%">0</strong><span data-i18n="hero.stat2">natūralūs šaldymo agentai</span></div>
+        <div class="stat"><strong data-count="25" data-suffix="+">0</strong><span data-i18n="hero.stat3">metų šaldymo patirties</span></div>
+      </div>
+    </div>
+    <div class="hero__scroll" data-i18n="hero.scroll">Slinkti</div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="products.eyebrow">Produktai</p>
+        <h2 data-i18n="products.title">Sukurti šaldyti. Suprojektuoti ilgaamžiškumui.</h2>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Produktų kategorijos">
+        <button class="filter is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">Visi</button>
+        <button class="filter" data-filter="wall" role="tab" aria-selected="false" data-i18n="filter.wall">Priešsieniniai</button>
+        <button class="filter" data-filter="island" role="tab" aria-selected="false" data-i18n="filter.island">Šaldymo salos</button>
+        <button class="filter" data-filter="counter" role="tab" aria-selected="false" data-i18n="filter.counter">Prekystaliai</button>
+        <button class="filter" data-filter="fresh" role="tab" aria-selected="false" data-i18n="filter.fresh">Vaisiams ir daržovėms</button>
+      </div>
+
+      <div class="cards">
+        <article class="card poster poster--1 reveal" data-cat="wall">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">MULTI<br><span class="accent">DECKS</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-dairy.png" alt="FREOR aukštas priešsieninis šaldymo baldas su pieno produktais" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+1…+10 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--2 reveal" data-cat="fresh">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">FRESH<br><span class="accent">ROLLER</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-roller.png" alt="FREOR žemas priešsieninis šaldymo baldas vaisiams ir daržovėms" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+2…+8 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--3 reveal" data-cat="fresh">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">ERIDA<br><span class="accent">SLIM</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-erida.png" alt="FREOR ERIDA šaldymo vitrina su užšaldytais produktais" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−18…−22 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂ · HFC</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--4 reveal" data-cat="wall">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">NDL<br><span class="accent">DELTA</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-delta.png" alt="FREOR DELTA šaldiklis — spintos ir salos derinys" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1880 / 2500 / 3750 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−18…−22 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂ · HFC/HFO</strong></div>
+              <div class="spec"><span>Energijos klasė</span><strong>nuo D</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--5 reveal" data-cat="island">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">NDL<br><span class="accent">LEDA</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-leda.png" alt="FREOR LEDA — horizontali šaldymo sala su stikliniais dangčiais" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1880 / 2500 / 3750 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−18…−24 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂ · HFC/HFO</strong></div>
+              <div class="spec"><span>Aušinimas</span><strong>Hydroloop (semi-plug-in)</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--6 reveal" data-cat="island">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">HELLA<br><span class="accent">ISLAND</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-hella.png" alt="FREOR HELLA — horizontali šaldymo sala su stikliniu dangčiu" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−18…−24 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--7 reveal" data-cat="wall">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">ORION<br><span class="accent">GLASS</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-orion.png" alt="FREOR ORION — šaldymo spinta su stiklinėmis durimis" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+1…+10 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--8 reveal" data-cat="counter">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">CALISTA<br><span class="accent">COUNTER</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-calista.png" alt="FREOR CALISTA — aptarnavimo prekystalis" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1000 / 1250 / 1875 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−1…+5 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--9 reveal" data-cat="wall">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">NEPTUN<br><span class="accent">WALL</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-neptun.png" alt="FREOR NEPTUN — atviras priešsieninis šaldymo baldas" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+1…+10 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--10 reveal" data-cat="wall">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">MERCURY<br><span class="accent">WALL</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-mercury.png" alt="FREOR MERCURY — kompaktiškas priešsieninis šaldymo baldas" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>940 / 1250 / 1875 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+1…+10 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--11 reveal" data-cat="counter">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">VEGA<br><span class="accent">SPACE</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-vega.png" alt="FREOR VEGA SPACE QB — aptarnavimo prekystalis" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1000 / 1250 / 1875 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−1…+8 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂ · HFC</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--12 reveal" data-cat="wall">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">JUPITER<br><span class="accent">LOADER</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-jupiter.png" alt="FREOR JUPITER Back Loader — priešsieninis baldas su pakrovimu iš galo" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+1…+10 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+              <div class="spec"><span>Pakrovimas</span><strong>Iš galo (back loader)</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--13 reveal" data-cat="counter">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">IDA QB<br><span class="accent">SERVE</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-idaqb.png" alt="FREOR NDL IDA QB — aptarnavimo prekystalis" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1000 / 1250 / 1875 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−1…+8 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--14 reveal" data-cat="counter">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">ELISA<br><span class="accent">VISION</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-elisa.png" alt="FREOR NDL ELISA VISION QB — aukšta aptarnavimo vitrina" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 / 2500 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>+2…+8 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+
+        <article class="card poster poster--15 reveal" data-cat="island">
+          <div class="poster__face">
+            <span class="poster__logo">FREOR</span>
+            <span class="poster__sub">PROFESIONALUS ŠALDYMAS</span>
+            <h3 class="poster__title">LEDA<br><span class="accent">COMPACT</span></h3>
+            <p class="poster__tagline">Šviežumas, kurį matai.</p>
+            <div class="poster__stage">
+              <span class="poster__ring"></span>
+              <img class="poster__photo" src="images/prod-ledacompact.png" alt="FREOR LEDA COMPACT — kompaktiška šaldymo sala" />
+              <span class="poster__badge"><span class="ribbon">NAUJIENA</span><small>RINKOJE</small></span>
+            </div>
+          </div>
+          <div class="poster__foot">
+            <button class="card__spec-btn" type="button" aria-expanded="false">Specifikacijos <span class="chev">▾</span></button>
+            <div class="card__specs"><div class="card__specs-inner">
+              <div class="spec"><span>Ilgis</span><strong>1250 / 1875 mm</strong></div>
+              <div class="spec"><span>Temperatūra</span><strong>−18…−24 °C</strong></div>
+              <div class="spec"><span>Šaltnešis</span><strong>R290 · CO₂</strong></div>
+            </div></div>
+            <span class="poster__cta">Užsisakykite jau šiandien →</span>
+            <span class="poster__contact">www.freor.com&nbsp;&nbsp;·&nbsp;&nbsp;+370 5 232 9188</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH ===== -->
+  <section class="section section--alt" id="tech">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="tech.eyebrow">Technologijos</p>
+        <h2 data-i18n="tech.title">Išmanu iš prigimties, ekologiška iš principo.</h2>
+      </div>
+
+      <div class="features">
+        <div class="feature reveal">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2s6 5 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7"/><path d="M12 22V12"/></svg>
+          </div>
+          <h4 data-i18n="tech.f1.title">R290 &amp; CO₂</h4>
+          <p data-i18n="tech.f1.text">Natūralūs šaldymo agentai, paliekantys minimalų pėdsaką klimatui.</p>
+          <div class="feature__media"><img src="images/prod-neptun.png" alt="FREOR NEPTUN šaldymo baldas su natūraliais šaltnešiais" /></div>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          </div>
+          <h4 data-i18n="tech.f2.title">HYDROLOOP sistema</h4>
+          <p data-i18n="tech.f2.text">Vandens kontūro technologija, didinanti efektyvumą ir taupanti energiją.</p>
+          <div class="feature__media"><img src="images/prod-leda.png" alt="FREOR LEDA su HYDROLOOP vandens kontūru" /></div>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h4 data-i18n="tech.f3.title">Plug &amp; Cool</h4>
+          <p data-i18n="tech.f3.text">Autonominė šaldymo įranga, paruošta naudoti vos ją įjungus.</p>
+          <div class="feature__media"><img src="images/prod-mercury.png" alt="FREOR MERCURY autonominė plug-in šaldymo įranga" /></div>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+          </div>
+          <h4 data-i18n="tech.f4.title">Dual Airflow</h4>
+          <p data-i18n="tech.f4.text">Dviguba oro cirkuliacija, palaikanti stabilią temperatūrą ir šviežumą.</p>
+          <div class="feature__media"><img src="images/prod-orion.png" alt="FREOR ORION su dviguba oro cirkuliacija" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARKETING / REKLAMA ===== -->
+  <section class="section" id="marketing">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="mkt.eyebrow">Reklama ir maketavimas</p>
+        <h2 data-i18n="mkt.title">Nuo idėjos iki paruoštos reklamos.</h2>
+        <p class="section__lead" data-i18n="mkt.lead">Reklaminių maketų pavyzdžiai, sukurti FREOR firminiu stiliumi — spaudai, socialiniams tinklams ir parodoms.</p>
+      </div>
+
+      <div class="featured reveal">
+        <figure class="featured__media">
+          <img src="images/poster-multidecks.png" alt="FREOR Multidecks reklaminis plakatas" />
+        </figure>
+        <div class="featured__info">
+          <span class="featured__badge" data-i18n="feat.badge">Autorinis darbas</span>
+          <h3 data-i18n="feat.title">FREOR Multidecks — reklaminis plakatas</h3>
+          <p data-i18n="feat.text">Pilnai sukurtas reklamos maketas: kompozicija, tipografika, firminės spalvos ir raginimas veikti. Paruošta tiek spaudai, tiek socialiniams tinklams.</p>
+          <ul class="featured__meta">
+            <li data-i18n="feat.m1">Idėja ir vizualinis sprendimas</li>
+            <li data-i18n="feat.m2">Tipografika ir kompozicija</li>
+            <li data-i18n="feat.m3">Paruošta spaudai (A-formatas)</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="mockups__label reveal" data-i18n="mkt.motion">Animuotas reklamos baneris</p>
+      <div class="abanner reveal" role="img" aria-label="FREOR Multidecks animuotas reklaminis baneris">
+        <div class="abanner__glow"></div>
+        <div class="abanner__text">
+          <span class="abanner__logo"><span class="nav__logo-mark"></span>FREOR</span>
+          <h3 class="abanner__head">
+            <span data-i18n="ab.head1">Šviežumas,</span>
+            <span data-i18n="ab.head2">kurį matai.</span>
+          </h3>
+          <span class="abanner__cta" data-i18n="ab.cta">Užsisakykite šiandien →</span>
+        </div>
+        <div class="abanner__product">
+          <img class="abanner__photo" src="images/prod-erida.png" alt="FREOR ERIDA šaldymo vitrina su šviežiais produktais" />
+        </div>
+        <span class="abanner__badge" data-i18n="ab.badge">NAUJIENA</span>
+      </div>
+
+      <p class="mockups__label reveal" data-i18n="mkt.gallery">Daugiau autorinių maketų</p>
+      <div class="gallery">
+        <figure class="gallery__item reveal">
+          <img src="images/poster-jupiter.png" alt="FREOR NDL Jupiter reklaminis plakatas" />
+          <figcaption data-i18n="gal.1">NDL Jupiter · plakatas</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/poster-roller-fv.png" alt="FREOR NDL Jupiter Roller F&V reklaminis plakatas" />
+          <figcaption data-i18n="gal.2">NDL Jupiter Roller F&amp;V · plakatas</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/poster-ida-qb.png" alt="FREOR IDA QB savitarnos reklaminis plakatas" />
+          <figcaption data-i18n="gal.3">IDA QB savitarna · plakatas</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/poster-hydroloop.png" alt="FREOR HYDROLOOP reklaminis plakatas" />
+          <figcaption data-i18n="gal.4">HYDROLOOP · plakatas</figcaption>
+        </figure>
+      </div>
+
+      <p class="mockups__label reveal" data-i18n="mkt.more">Koncepcijos kitiems formatams</p>
+      <div class="mockups">
+        <!-- Poster A2 -->
+        <figure class="mockup reveal">
+          <div class="poster">
+            <div class="poster__top">
+              <span class="poster__logo"><span class="nav__logo-mark"></span>FREOR</span>
+              <span class="poster__badge">R290 &amp; CO₂</span>
+            </div>
+            <h3 class="poster__head" data-i18n="mkt.poster.head">Šaldymas,<br/>gerbiantis<br/>planetą.</h3>
+            <img class="poster__art" src="images/prod-dairy.png" alt="FREOR energiją taupantis šaldymo baldas" />
+            <p class="poster__foot" data-i18n="mkt.poster.foot">Energiją taupanti šaldymo įranga · Vilnius</p>
+          </div>
+          <figcaption data-i18n="mkt.poster.cap">A2 plakatas · paruošta spaudai</figcaption>
+        </figure>
+
+        <!-- Instagram square -->
+        <figure class="mockup reveal">
+          <div class="social">
+            <div class="social__bar">
+              <span class="nav__logo-mark"></span><strong>freor</strong>
+            </div>
+            <div class="social__canvas">
+              <img class="social__photo" src="images/prod-roller.png" alt="FREOR energiją taupantis šaldymo baldas" />
+              <span class="social__big">−60<i>%</i></span>
+              <span class="social__cap" data-i18n="mkt.social.cap">energijos sąnaudų</span>
+              <span class="social__tag">#COOLingTeam</span>
+            </div>
+            <div class="social__actions"><span>♡</span><span>◎</span><span>➤</span></div>
+          </div>
+          <figcaption data-i18n="mkt.social.cap2">Instagram įrašas · 1080×1080</figcaption>
+        </figure>
+
+        <!-- Roll-up banner -->
+        <figure class="mockup reveal">
+          <div class="rollup">
+            <span class="rollup__logo"><span class="nav__logo-mark"></span>FREOR</span>
+            <span class="rollup__num">25</span>
+            <span class="rollup__years" data-i18n="mkt.rollup.years">metai šaldymo</span>
+            <span class="rollup__line"></span>
+            <p class="rollup__text" data-i18n="mkt.rollup.text">Inovacijos. Kokybė.<br/>Tvarumas.</p>
+            <img class="rollup__photo" src="images/prod-erida.png" alt="FREOR šaldymo baldas" />
+            <span class="rollup__base"></span>
+          </div>
+          <figcaption data-i18n="mkt.rollup.cap">Roll-up baneris · parodoms</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESIGN PROCESS ===== -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="proc.eyebrow">Dizaino procesas</p>
+        <h2 data-i18n="proc.title">Nuo eskizo iki gatavo maketo.</h2>
+        <p class="section__lead" data-i18n="proc.lead">Kiekvienas maketas pradedamas nuo idėjos, o ne nuo programos. Taip dirbu su kiekvienu FREOR vizualu.</p>
+      </div>
+
+      <div class="process reveal">
+        <article class="pstep">
+          <div class="pstep__frame pstep__frame--sketch">
+            <svg viewBox="0 0 200 250" fill="none" stroke="#1f2a33" stroke-width="2" aria-hidden="true">
+              <rect x="20" y="16" width="60" height="9" rx="4"/>
+              <rect x="20" y="36" width="120" height="20" rx="4"/>
+              <rect x="20" y="62" width="90" height="20" rx="4"/>
+              <circle cx="100" cy="150" r="52" stroke-dasharray="6 7"/>
+              <path d="M70 150 q30 -34 60 0 q-30 34 -60 0z"/>
+              <rect x="40" y="214" width="120" height="14" rx="6"/>
+              <path d="M150 30 l16 0 m-8 -8 l0 16" stroke="#1ec9a2"/>
+            </svg>
+          </div>
+          <span class="pstep__num">01</span>
+          <h4 data-i18n="proc.s1.title">Eskizas</h4>
+          <p data-i18n="proc.s1.text">Ranka brėžiu kompoziciją: kur logotipas, antraštė, produktas ir raginimas veikti.</p>
+        </article>
+
+        <span class="process__arrow" aria-hidden="true">→</span>
+
+        <article class="pstep">
+          <div class="pstep__frame pstep__frame--grid">
+            <svg viewBox="0 0 200 250" fill="none" aria-hidden="true">
+              <g stroke="rgba(30,201,162,0.5)" stroke-width="1">
+                <line x1="50" y1="0" x2="50" y2="250"/><line x1="100" y1="0" x2="100" y2="250"/><line x1="150" y1="0" x2="150" y2="250"/>
+                <line x1="0" y1="62" x2="200" y2="62"/><line x1="0" y1="125" x2="200" y2="125"/><line x1="0" y1="188" x2="200" y2="188"/>
+              </g>
+              <rect x="20" y="20" width="56" height="10" rx="3" fill="#1ec9a2"/>
+              <rect x="20" y="40" width="120" height="26" rx="4" fill="#cfd8e2"/>
+              <rect x="20" y="72" width="80" height="14" rx="4" fill="#9aa6b4"/>
+              <circle cx="100" cy="150" r="46" fill="rgba(30,201,162,0.18)" stroke="#1ec9a2" stroke-dasharray="5 6"/>
+              <rect x="74" y="128" width="52" height="44" rx="5" fill="#aeb9c6"/>
+              <rect x="40" y="214" width="120" height="16" rx="6" fill="#1ec9a2"/>
+            </svg>
+          </div>
+          <span class="pstep__num">02</span>
+          <h4 data-i18n="proc.s2.title">Tinklelis ir spalvos</h4>
+          <p data-i18n="proc.s2.text">Sudėlioju tipografiką ant tinklelio ir parenku firmines FREOR spalvas bei kontrastą.</p>
+        </article>
+
+        <span class="process__arrow" aria-hidden="true">→</span>
+
+        <article class="pstep">
+          <div class="pstep__frame pstep__frame--final">
+            <img src="images/poster-jupiter.png" alt="FREOR NDL Jupiter — galutinis reklaminis plakatas" />
+          </div>
+          <span class="pstep__num">03</span>
+          <h4 data-i18n="proc.s3.title">Gatavas maketas</h4>
+          <p data-i18n="proc.s3.text">Paruoštas plakatas — spaudai, socialiniams tinklams ir parodoms. Vienas stilius, daug formatų.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS / CASE STUDIES ===== -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="proj.eyebrow">Įgyvendinti projektai</p>
+        <h2 data-i18n="proj.title">Naujienos ir realūs projektai.</h2>
+      </div>
+
+      <div class="cases">
+        <figure class="case reveal">
+          <div class="case__img case__img--1">
+            <img src="images/prod-dairy.png" alt="FREOR šaldymo baldas Monoprix parduotuvėje" />
+            <span class="case__tag" data-i18n="proj.c1.tag">ATVEJIS</span>
+          </div>
+          <h4 data-i18n="proj.c1.title">Monoprix parduotuvė · Paryžius</h4>
+        </figure>
+
+        <figure class="case reveal">
+          <div class="case__img case__img--2">
+            <img src="images/prod-leda.png" alt="FREOR HYDROLOOP monoblokas" />
+            <span class="case__tag" data-i18n="proj.c2.tag">NAUJIENA</span>
+          </div>
+          <h4 data-i18n="proj.c2.title">HYDROLOOP monoblokas šaldymo kamerai</h4>
+        </figure>
+
+        <figure class="case reveal">
+          <div class="case__img case__img--3">
+            <img src="images/prod-delta.png" alt="FREOR šaldymo baldai tvariame prekybos centre" />
+            <span class="case__tag" data-i18n="proj.c3.tag">ATVEJIS</span>
+          </div>
+          <h4 data-i18n="proj.c3.title">Tvarus prekybos centras · Vilnius</h4>
+        </figure>
+
+        <figure class="case reveal">
+          <div class="case__img case__img--4">
+            <img src="images/prod-erida.png" alt="FREOR IDA QB savitarnos prekystalis" />
+            <span class="case__tag" data-i18n="proj.c4.tag">NAUJIENA</span>
+          </div>
+          <h4 data-i18n="proj.c4.title">IDA QB savitarnos prekystalis</h4>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SUSTAINABILITY BAND ===== -->
+  <section class="band reveal" id="sustain">
+    <div class="container band__inner">
+      <div>
+        <p class="eyebrow" data-i18n="sustain.eyebrow">Tvarumas · #COOLingTeam</p>
+        <h2 data-i18n="sustain.title">Šaldymas, gerbiantis planetą.</h2>
+      </div>
+      <a href="#products" class="btn btn--primary" data-i18n="sustain.cta">Naršyti produktus</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / CANDIDATE PITCH ===== -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__intro reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">Apie šį projektą</p>
+        <h2 data-i18n="about.title">Kodėl sukūriau šią svetainę?</h2>
+        <p data-i18n="about.p1">
+          Esu <strong>Marekas Jancevičius</strong>, antro kurso informatikos studentas, ieškantis 2 mėnesių praktikos.
+          Šią koncepcinę svetainę sukūriau specialiai FREOR — norėdamas parodyti, kaip suprantu jūsų prekės ženklą,
+          minimalistinį dizainą ir tvarumo vertybes.
+        </p>
+        <p data-i18n="about.p2">
+          Mano stiprybė — dizaino ir technologijų jungtis: galiu ne tik maketuoti ir kurti vizualinę medžiagą,
+          bet ir atgaivinti idėjas internete — su animacija, interaktyvumu ir dvikalbiu (LT/EN) turiniu.
+        </p>
+        <a href="mailto:dominyka.germanaite@freor.com?subject=Grafikos%20dizainerio%20(-%C4%97s)%20%E2%80%93%20rinkodaros%20specialisto%20(-%C4%97s)%20pareigoms%20u%C5%BEimti" class="btn btn--primary" data-i18n="about.cta">Susisiekti su manimi</a>
+      </div>
+
+      <div class="about__skills reveal">
+        <h3 data-i18n="about.skillsTitle">Ką galiu pasiūlyti</h3>
+        <ul class="skills">
+          <li><span data-i18n="about.s1">Grafinis dizainas ir maketavimas</span></li>
+          <li><span data-i18n="about.s2">Adobe Photoshop, Illustrator, InDesign</span></li>
+          <li><span data-i18n="about.s3">Animuota grafika ir interaktyvumas</span></li>
+          <li><span data-i18n="about.s4">Web dizainas (HTML / CSS / JS)</span></li>
+          <li><span data-i18n="about.s5">Lietuvių ir anglų kalbos</span></li>
+          <li><span data-i18n="about.s6">Atidumas detalėms ir minimalizmas</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img class="footer__logo-img" src="images/freor-logo-white.png" alt="FREOR" />
+      </div>
+      <p class="footer__text" data-i18n="footer.text">
+        Koncepcinis projektas, sukurtas <strong>Mareko Jancevičiaus</strong><br />
+        Įkvėptas FREOR inovacijų ir tvarumo. · Vilnius
+      </p>
+      <p class="footer__meta" data-i18n="footer.meta">© 2026 · Išmaniojo šaldymo koncepcija · Nekomercinis portfolio darbas</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
